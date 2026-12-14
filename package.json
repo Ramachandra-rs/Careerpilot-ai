@@ -1,0 +1,43 @@
+{
+  "name": "careerpilot-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "postinstall": "node scripts/setup-pdf-worker.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@neon/auth": "^0.8.2",
+    "@neondatabase/serverless": "^1.2.2",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.2",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.91.0",
+    "next": "16.5.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": "26.x"
+  }
+}
